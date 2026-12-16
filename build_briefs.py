@@ -156,13 +156,15 @@ INDEX_TEMPLATE = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>美股科技股与 AI 晚间简报</title>
+<title>揽月深水夜航</title>
 <style>{css}</style>
 </head>
 <body>
 <div class="wrap">
 <header>
-<h1>美股科技股与 AI 晚间简报</h1>
+<h1>揽月深水夜航</h1>
+<p class="meta">收盘后的科技股与 AI 判断</p>
+<p class="meta">揽月深水夜航是一个聚焦美股科技股与 AI 的晚间判断记录站点。每日约 19:58 更新，在噪声退去之后，梳理关键信号、可能性判断、触发条件与已确认事实。不追热点，不搬运结论，只把白天被淹没的暗线捞上来，留下可复盘的晚间判断札记。</p>
 <p class="meta">每日约 19:58（新加坡时间）更新 &middot; 共 {count} 期 &middot; 基于公开信息，不构成投资建议</p>
 </header>
 
@@ -176,7 +178,7 @@ INDEX_TEMPLATE = """<!doctype html>
 {months}
 
 <section class="month">
-<h2>精选研报分析</h2>
+<h2>揽月深水研析 · 精选研报分析</h2>
 <a class="entry" href="research/index.html"><span class="d">栏目</span><span class="s">外资研报精选解读：研报正文为主，视频解读为辅</span></a>
 </section>
 
