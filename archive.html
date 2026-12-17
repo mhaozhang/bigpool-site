@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>档案检索 · 揽月深水夜航</title><style>
+:root{--bg:#0b0f17;--card:#141b28;--card2:#0f1520;--line:#223047;
+--text:#e8eef7;--muted:#93a3b8;--accent:#5ea8ff;--green:#34d399;--amber:#fbbf24;--red:#f87171}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--text);line-height:1.75;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+background:radial-gradient(900px 480px at 80% -10%,#1c2f52 0%,transparent 60%),
+radial-gradient(700px 380px at -10% 110%,#152a3d 0%,transparent 55%),var(--bg)}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 48px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+h1{font-size:25px;line-height:1.45;margin:10px 0 4px}
+h2{font-size:20px;margin:32px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;margin:26px 0 8px}
+p{margin:10px 0}
+ul,ol{margin:10px 0;padding-left:22px}
+li{margin:6px 0}
+li::marker{color:var(--muted)}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--accent);
+background:rgba(94,168,255,.08);border-radius:0 10px 10px 0;color:var(--muted)}
+blockquote p{margin:4px 0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+background:rgba(94,168,255,.12);color:var(--accent);padding:1px 6px;border-radius:5px;font-size:.88em}
+pre{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;overflow-x:auto}
+pre code{background:none;color:var(--text);padding:0}
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:14px;white-space:nowrap}
+th,td{padding:8px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--card);color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:none}
+hr{border:none;border-top:1px solid var(--line);margin:28px 0}
+.back{display:inline-block;font-size:14px;margin-bottom:4px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 6px}
+footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;line-height:1.8}
+.hero{background:linear-gradient(180deg,#182238,#101827);border:1px solid var(--line);
+border-radius:18px;padding:22px;margin:24px 0 8px}
+.hero .tag{display:inline-block;font-size:12px;letter-spacing:1px;color:var(--accent);
+border:1px solid rgba(94,168,255,.4);padding:3px 10px;border-radius:999px;margin-bottom:12px}
+.hero h2{border:none;margin:0 0 10px;font-size:21px;line-height:1.5;padding-bottom:0}
+.hero ul{margin:8px 0}
+.hero .more{display:inline-block;margin-top:10px;font-weight:600}
+.month{margin-top:34px}
+.entry{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:14px;
+margin:10px 0;background:var(--card2);color:var(--text)}
+.entry:hover{border-color:var(--accent);text-decoration:none}
+.entry .d{font-size:13px;color:var(--muted)}
+.entry .s{font-size:15px;margin-top:4px;line-height:1.6}
+.node{margin-top:36px;background:var(--card2);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.node h2{border:none;margin:0 0 10px;padding-bottom:0;font-size:17px}
+.node .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.node .info{color:var(--muted);font-size:13px;line-height:1.8;margin-top:10px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;
+font-size:13px;font-weight:600;border:1px solid var(--line);color:var(--muted);background:var(--card)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--muted)}
+.pill.on{color:var(--green);border-color:rgba(52,211,153,.4)}
+.pill.on .dot{background:var(--green);box-shadow:0 0 10px var(--green)}
+.pill.warn{color:var(--amber);border-color:rgba(251,191,36,.4)}
+.pill.warn .dot{background:var(--amber)}
+.pill.off{color:var(--red);border-color:rgba(248,113,113,.4)}
+.pill.off .dot{background:var(--red)}
+
+.search{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card2);color:var(--text);font-size:16px;margin:14px 0 10px}
+.chip{margin:0 6px 8px 0;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--muted);cursor:pointer;font-size:13px}
+.chip:hover{color:var(--accent);border-color:var(--accent)}
+.entry .d,.entry .s{display:block} .entry .d{color:var(--muted);font-size:13px}
+</style></head><body><div class="wrap">
+<a class="back" href="/">&larr; 返回揽月深水夜航</a>
+<h1>档案检索</h1>
+<p class="meta">共 24 篇（简报 23 期 · 研报 1 篇）。输入日期、关键词或股票代码，或点下面的代码，只看提到它的期数。</p>
+<input class="search" id="q" type="search" placeholder="搜：120、出口管制、MU、2026年12月…">
+<div><button class="chip" data-q="nvda">NVDA</button><button class="chip" data-q="crwv">CRWV</button><button class="chip" data-q="nbis">NBIS</button><button class="chip" data-q="mrvl">MRVL</button><button class="chip" data-q="lite">LITE</button><button class="chip" data-q="avgo">AVGO</button><button class="chip" data-q="intc">INTC</button><button class="chip" data-q="amd">AMD</button><button class="chip" data-q="arm">ARM</button><button class="chip" data-q="sndk">SNDK</button><button class="chip" data-q="mu">MU</button><button class="chip" data-q="wdc">WDC</button><button class="chip" data-q="stx">STX</button><button class="chip" data-q="aaoi">AAOI</button><button class="chip" data-q="poet">POET</button><button class="chip" data-q="cohr">COHR</button><button class="chip" data-q="tsm">TSM</button><button class="chip" data-q="asml">ASML</button><button class="chip" data-q="amat">AMAT</button><button class="chip" data-q="ant">ANT</button><button class="chip" data-q="">全部</button></div>
+<p class="meta" id="count"></p>
+<div id="list">
+<a class="entry" href="/research/2026-12-16-laolihai.html" data-search="2026年12月16日（周三） 「11月经济数据简评」总结：各项指标全面转弱且不及预期（精选研报分析首篇）  研报"><span class="d">2026年12月16日（周三） · 研报</span><span class="s">「11月经济数据简评」总结：各项指标全面转弱且不及预期（精选研报分析首篇）</span></a>
+<a class="entry" href="/briefs/2026-12-16.html" data-search="2026年12月16日（周三） nvda 已收盘跌破 120 美元，破位由「可能性」变为已确认；盘前反弹能否收复 120 是今日关键 nvda crwv intc sndk mu aaoi ant 简报"><span class="d">2026年12月16日（周三） · 简报</span><span class="s">NVDA 已收盘跌破 120 美元，破位由「可能性」变为已确认；盘前反弹能否收复 120 是今日关键</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · INTC · SNDK · MU · AAOI · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-15.html" data-search="2026年12月15日（周二） nvda 收盘跌破 124.50 美元，距 120 美元仅 3.0%，破位可能性较昨日明显上升 nvda crwv sndk mu aaoi ant 简报"><span class="d">2026年12月15日（周二） · 简报</span><span class="s">NVDA 收盘跌破 124.50 美元，距 120 美元仅 3.0%，破位可能性较昨日明显上升</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · SNDK · MU · AAOI · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-14.html" data-search="2026年12月14日（周一） nvda 距 120 美元仍为 6.3%，破位可能性较昨日无明显变化、仍处高位 nvda crwv nbis intc amd sndk mu aaoi asml ant 简报"><span class="d">2026年12月14日（周一） · 简报</span><span class="s">NVDA 距 120 美元仍为 6.3%，破位可能性较昨日无明显变化、仍处高位</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · NBIS · INTC · AMD · SNDK · MU · AAOI · ASML · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-13.html" data-search="2026年12月13日（周日） nvda 距 120 美元仍为 6.3%，破位可能性较昨日无明显变化、仍处高位 nvda crwv sndk mu aaoi ant 简报"><span class="d">2026年12月13日（周日） · 简报</span><span class="s">NVDA 距 120 美元仍为 6.3%，破位可能性较昨日无明显变化、仍处高位</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · SNDK · MU · AAOI · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-12.html" data-search="2026年12月12日（周六） nvda 距 120 美元 6.3%，破位可能性较昨日略有下降、仍处高位 nvda crwv nbis avgo sndk mu aaoi poet cohr asml ant 简报"><span class="d">2026年12月12日（周六） · 简报</span><span class="s">NVDA 距 120 美元 6.3%，破位可能性较昨日略有下降、仍处高位</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · NBIS · AVGO · SNDK · MU · AAOI · POET · COHR · ASML · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-11.html" data-search="2026年12月11日（周五） nvda 距 120 美元仅 4.4%，破位可能性较上次明显上升 nvda nbis avgo sndk mu aaoi cohr asml ant 简报"><span class="d">2026年12月11日（周五） · 简报</span><span class="s">NVDA 距 120 美元仅 4.4%，破位可能性较上次明显上升</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · NBIS · AVGO · SNDK · MU · AAOI · COHR · ASML · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-10.html" data-search="2026年12月10日（周四） nvda 收 132.82 美元（+2.28%），五连跌终结，收盘收复 130 美元；盘中低点 128.76 美元，仍高于 124.50 美元… nvda crwv nbis avgo amd sndk mu aaoi asml amat ant 简报"><span class="d">2026年12月10日（周四） · 简报</span><span class="s">NVDA 收 132.82 美元（+2.28%），五连跌终结，收盘收复 130 美元；盘中低点 128.76 美元，仍高于 124.50 美元…</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · NBIS · AVGO · AMD · SNDK · MU · AAOI · ASML · AMAT · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-09.html" data-search="2026年12月9日（周三） nvda 距 120 美元的可能性较 12月8日晚上升。最新收盘 12月8日 129.86 美元（-0.77%），距 120 美元仅高 9.8… nvda mrvl avgo mu aaoi ant 简报"><span class="d">2026年12月9日（周三） · 简报</span><span class="s">NVDA 距 120 美元的可能性较 12月8日晚上升。最新收盘 12月8日 129.86 美元（-0.77%），距 120 美元仅高 9.8…</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · MRVL · AVGO · MU · AAOI · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-08.html" data-search="2026年12月8日（周二） nvda 距 120 美元的可能性较 12月6日晚上升。最新收盘 12月7日 130.87 美元（-5.72%），距 120 美元仅高 10.… nvda mrvl avgo sndk mu wdc stx aaoi ant 简报"><span class="d">2026年12月8日（周二） · 简报</span><span class="s">NVDA 距 120 美元的可能性较 12月6日晚上升。最新收盘 12月7日 130.87 美元（-5.72%），距 120 美元仅高 10.…</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · MRVL · AVGO · SNDK · MU · WDC · STX · AAOI · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-07.html" data-search="2026年12月7日（周一） 最新收盘仍为 12月4日（周五）：nvda 138.81 美元（-7.81%），距 120 美元高 15.7%，需再跌约 13.5% 才触及；… nvda mrvl avgo amd mu aaoi ant 简报"><span class="d">2026年12月7日（周一） · 简报</span><span class="s">最新收盘仍为 12月4日（周五）：NVDA 138.81 美元（-7.81%），距 120 美元高 15.7%，需再跌约 13.5% 才触及；…</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · MRVL · AVGO · AMD · MU · AAOI · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-05.html" data-search="2026年12月5日（周六） nvda收138.81美元，跌7.81%（前收150.57），收盘跌破148.80与140，盘后133.62美元再跌3.74%；距120美元高…  简报"><span class="d">2026年12月5日（周六） · 简报</span><span class="s">NVDA收138.81美元，跌7.81%（前收150.57），收盘跌破148.80与140，盘后133.62美元再跌3.74%；距120美元高…</span></a>
+<a class="entry" href="/briefs/2026-12-04.html" data-search="2026年12月4日（周五） 指数：纳指100 +0.89% 至 27,610.99；纳斯达克综指 +0.34% 至 24,773.02；标普500 +0.07% 至 7,… nvda crwv nbis mrvl lite avgo intc amd arm sndk mu wdc stx aaoi poet tsm asml amat ant 简报"><span class="d">2026年12月4日（周五） · 简报</span><span class="s">指数：纳指100 +0.89% 至 27,610.99；纳斯达克综指 +0.34% 至 24,773.02；标普500 +0.07% 至 7,…</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · NBIS · MRVL · LITE · AVGO · INTC · AMD · ARM · SNDK · MU · WDC · STX · AAOI · POET · TSM · ASML · AMAT · ANT</span></a>
+<a class="entry" href="/briefs/2026-12-03.html" data-search="2026年12月3日（周四） 英伟达跌到 120 美元的可能性较 12 月 1 日收盘时小幅上升，但仍需再跌约 21% nvda crwv nbis mrvl lite avgo sndk mu ant 简报"><span class="d">2026年12月3日（周四） · 简报</span><span class="s">英伟达跌到 120 美元的可能性较 12 月 1 日收盘时小幅上升，但仍需再跌约 21%</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · NBIS · MRVL · LITE · AVGO · SNDK · MU · ANT</span></a>
+<a class="entry" href="/briefs/2026-11-27.html" data-search="2026年11月27日（周五） 英伟达跌到 120 美元的可能性较昨日略有下降，但未质变 nvda crwv nbis mrvl lite avgo amd sndk mu ant 简报"><span class="d">2026年11月27日（周五） · 简报</span><span class="s">英伟达跌到 120 美元的可能性较昨日略有下降，但未质变</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · NBIS · MRVL · LITE · AVGO · AMD · SNDK · MU · ANT</span></a>
+<a class="entry" href="/briefs/2026-11-26.html" data-search="2026年11月26日（周四） 英伟达跌到 120 美元的可能性没有质变，但短期压力上升 nvda crwv nbis mrvl lite avgo amd arm sndk mu aaoi poet 简报"><span class="d">2026年11月26日（周四） · 简报</span><span class="s">英伟达跌到 120 美元的可能性没有质变，但短期压力上升</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · NBIS · MRVL · LITE · AVGO · AMD · ARM · SNDK · MU · AAOI · POET</span></a>
+<a class="entry" href="/briefs/2026-11-25.html" data-search="2026年11月25日（周三） 英伟达11月24日收155.38美元，跌5.86%，回吐周一暴涨的部分涨幅，但仍高于120美元约29.5%（高35.38美元）。跌破$120的… crwv nbis lite sndk mu wdc stx poet cohr 简报"><span class="d">2026年11月25日（周三） · 简报</span><span class="s">英伟达11月24日收155.38美元，跌5.86%，回吐周一暴涨的部分涨幅，但仍高于120美元约29.5%（高35.38美元）。跌破$120的…</span><span class="s" style="color:var(--muted);font-size:13px">CRWV · NBIS · LITE · SNDK · MU · WDC · STX · POET · COHR</span></a>
+<a class="entry" href="/briefs/2026-11-24.html" data-search="2026年11月24日（周二） 英伟达董事会11月23日全票通过，恢复黄仁勋总裁兼ceo及董事职务，即刻生效。 nvda单日暴涨31.48%，收165.05美元，市值单日增加… nvda crwv nbis mrvl lite intc amd sndk mu 简报"><span class="d">2026年11月24日（周二） · 简报</span><span class="s">英伟达董事会11月23日全票通过，恢复黄仁勋总裁兼CEO及董事职务，即刻生效。 NVDA单日暴涨31.48%，收165.05美元，市值单日增加…</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · CRWV · NBIS · MRVL · LITE · INTC · AMD · SNDK · MU</span></a>
+<a class="entry" href="/briefs/2026-11-22.html" data-search="2026年11月22日（周日） 可能性与昨日持平，仍处高位，尚未触发。 nvda周五收于125.53美元，距120美元仅剩4.41%的空间；周末没有新的市场价格信号，判断不变… mrvl 简报"><span class="d">2026年11月22日（周日） · 简报</span><span class="s">可能性与昨日持平，仍处高位，尚未触发。 NVDA周五收于125.53美元，距120美元仅剩4.41%的空间；周末没有新的市场价格信号，判断不变…</span><span class="s" style="color:var(--muted);font-size:13px">MRVL</span></a>
+<a class="entry" href="/briefs/2026-11-21.html" data-search="2026年11月21日（周六） 可能性较昨日（11月20日简报时）显著上升，但尚未触发。 nvda收于125.53美元，单日暴跌14.01%，距120美元仅剩4.41%的空间… mrvl intc 简报"><span class="d">2026年11月21日（周六） · 简报</span><span class="s">可能性较昨日（11月20日简报时）显著上升，但尚未触发。 NVDA收于125.53美元，单日暴跌14.01%，距120美元仅剩4.41%的空间…</span><span class="s" style="color:var(--muted);font-size:13px">MRVL · INTC</span></a>
+<a class="entry" href="/briefs/2026-11-20.html" data-search="2026年11月20日（周五） 可能性较昨日（11月19日晨间快讯时）没有变化，仍比11月13日时更近。 nvda收于145.98美元，跌3.30%，已跌破11月12日盘中低… mrvl avgo intc wdc stx poet tsm 简报"><span class="d">2026年11月20日（周五） · 简报</span><span class="s">可能性较昨日（11月19日晨间快讯时）没有变化，仍比11月13日时更近。 NVDA收于145.98美元，跌3.30%，已跌破11月12日盘中低…</span><span class="s" style="color:var(--muted);font-size:13px">MRVL · AVGO · INTC · WDC · STX · POET · TSM</span></a>
+<a class="entry" href="/briefs/2026-11-19.html" data-search="2026年11月19日（周四） 英伟达跌到120美元的可能性较上次汇报进一步上升 nvda mrvl lite avgo intc amd arm sndk mu aaoi poet asml 简报"><span class="d">2026年11月19日（周四） · 简报</span><span class="s">英伟达跌到120美元的可能性较上次汇报进一步上升</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · MRVL · LITE · AVGO · INTC · AMD · ARM · SNDK · MU · AAOI · POET · ASML</span></a>
+<a class="entry" href="/briefs/2026-11-17.html" data-search="2026年11月17日（周二） 156.14美元较120美元仍高30.1%，跌到120美元需再跌23.1%；较11月12日盘中低点148.8美元高4.9%，较153.74美元… nvda amd poet asml 简报"><span class="d">2026年11月17日（周二） · 简报</span><span class="s">156.14美元较120美元仍高30.1%，跌到120美元需再跌23.1%；较11月12日盘中低点148.8美元高4.9%，较153.74美元…</span><span class="s" style="color:var(--muted);font-size:13px">NVDA · AMD · POET · ASML</span></a>
+<a class="entry" href="/briefs/2026-11-15.html" data-search="2026年11月15日（周日） 较上次汇报略有上升，但尚未成为基准情形。162.85美元距120美元还需再跌约26.3%；距153.74美元支撑位约5.6%，距11月12日盘… sndk 简报"><span class="d">2026年11月15日（周日） · 简报</span><span class="s">较上次汇报略有上升，但尚未成为基准情形。162.85美元距120美元还需再跌约26.3%；距153.74美元支撑位约5.6%，距11月12日盘…</span><span class="s" style="color:var(--muted);font-size:13px">SNDK</span></a>
+</div>
+<footer>以上基于公开信息，不构成投资建议。<br>揽月深水夜航 · 揽月深水研析</footer>
+</div><script>
+const q=document.getElementById('q'),items=[...document.querySelectorAll('#list .entry')],count=document.getElementById('count');
+function run(){const v=q.value.trim().toLowerCase();let n=0;items.forEach(e=>{const hit=!v||e.dataset.search.includes(v);e.style.display=hit?'':'none';if(hit)n++});count.textContent=v?('找到 '+n+' 篇'):''}
+q.addEventListener('input',run);
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{q.value=c.dataset.q;run()});
+</script></body></html>

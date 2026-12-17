@@ -178,6 +178,7 @@ INDEX_TEMPLATE = """<!doctype html>
 {months}
 
 <section class="month">
+<p class="meta"><a href="archive.html">档案检索：按日期、关键词、股票代码查往期简报与研报 &rarr;</a></p>
 <h2>揽月深水研析 · 精选研报分析</h2>
 <a class="entry" href="research/index.html"><span class="d">栏目</span><span class="s">外资研报精选解读：研报正文为主，视频解读为辅</span></a>
 </section>
